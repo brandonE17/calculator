@@ -1,4 +1,4 @@
-# calculator
+# Zelfgemaakte calculator 
 mijn 1ste project 
 
 hier maakte ik kennis met software development, het was een leerproces want het was ook nieuw voor mij.
